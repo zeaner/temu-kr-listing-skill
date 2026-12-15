@@ -6,7 +6,7 @@ An independent, open-source Agent Skill for Temu Korea sellers: product imagery,
 
 [中文](#中文) · [한국어](#한국어) · [English](#english) · [安装与更新 / Installation](docs/INSTALL.md) · [更新日志](CHANGELOG.md)
 
-> Version 1.1.0 | MIT | Unofficial community project. Not affiliated with or endorsed by Temu or NAVER.
+> Version 1.2.0 | MIT | Unofficial community project. Not affiliated with or endorsed by Temu or NAVER.
 
 ## 中文
 
@@ -57,6 +57,8 @@ Example: “Create Korean listing assets for this product based on Temu Korea re
 No paid API or server is bundled; web access, image generation, and local execution depend on the host. This is not an official approval or automatic listing-submission service.
 
 ## Installation & updates
+
+**v1.2.0 ChatGPT-first:** all operating instructions are embedded in SKILL.md; native image generation and search are used when available. No required scripts or external skill resources. For ZIP imports choose the minimal ChatGPT plugin or standalone skill archive (see installation guide). The diagnostic marker is documented in the skill; test installed loading before production use.
 
 See [docs/INSTALL.md](docs/INSTALL.md) for supported GitHub marketplace installation, manual ZIP import, and update limitations.
 
