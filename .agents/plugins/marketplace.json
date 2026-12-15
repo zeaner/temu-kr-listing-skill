@@ -1,0 +1,23 @@
+{
+  "name": "temu-kr-listing",
+  "interface": {
+    "displayName": "Temu KR Listing Skills"
+  },
+  "plugins": [
+    {
+      "name": "temu-kr-listing-skill",
+      "source": {
+        "source": "local",
+        "path": "./plugins/temu-kr-listing-skill"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity",
+      "interface": {
+        "displayName": "Temu KR Listing Skill"
+      }
+    }
+  ]
+}
