@@ -1,0 +1,24 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "temu-kr-listing-skill",
+  "version": "1.1.0",
+  "description": "Generate faithful product imagery and localized Korean listings for Temu Korea, with keyword research and preflight checks.",
+  "author": {
+    "name": "zeaner"
+  },
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Temu KR Listing Skill",
+        "shortDescription": "Korean listing and images",
+        "longDescription": "Create Korean product titles, descriptions and SKU-aware images from real product references, research relevant Korean search terms, and check listing assets against documented seller-facing guidance.",
+        "developerName": "zeaner",
+        "category": "Productivity",
+        "capabilities": [
+          "Interactive"
+        ],
+        "defaultPrompt": "请根据商品实拍图和已确认的参数，生成适合 Temu 韩国站的商品图文素材。"
+      }
+    }
+  }
+}
