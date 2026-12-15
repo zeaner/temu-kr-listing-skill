@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.2.0 — 2026-12-15
+
+- ChatGPT-first self-contained SKILL.md: embedded platform, SEO, brand, environmental and creative rules; no mandatory resource reads or Python execution.
+- Native host capabilities with graceful fallbacks and an installed-load diagnostic marker.
+- Full portable plugin plus minimal two-file ChatGPT plugin and one-file standalone skill ZIP builds for compatibility testing.
+- Addresses a reported installed-skill read failure by reducing runtime dependencies; root cause and actual ChatGPT loading remain unverified.
+
 ## 1.1.0 — 2026-12-15
 
 First public repository version.
