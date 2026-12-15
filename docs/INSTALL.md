@@ -33,6 +33,8 @@ cd temu-kr-listing-skill
 python scripts/package_plugin.py
 ```
 
+The build creates three archives: the full portable plugin, a minimal ChatGPT plugin containing only plugin.json and SKILL.md, and a standalone skill containing only SKILL.md in its named folder. For ordinary ChatGPT prefer the standalone skill upload if offered; alternatively use the minimal plugin ZIP. Do not upload the outer GitHub Actions artifact or the standalone skill ZIP to a plugin-only importer.
+
 In ChatGPT web, if the account supports ZIP import, open Plugins, choose Add ZIP file, and select the resulting file under dist/. Alternatively use the host's standalone skill upload feature if available, with the complete skill directory. A manually imported ZIP is a separate copy and does not automatically receive the author's GitHub updates; repeat import or use the host's update option after new versions.
 
 ## 3. Direct Agent Skill install
@@ -46,6 +48,10 @@ ln -s ~/temu-kr-listing-skill/plugins/temu-kr-listing-skill/skills/temu-kr-listi
 ```
 
 Review the source before installing. If the destination already exists, don't overwrite it blindly. For updates: `git -C ~/temu-kr-listing-skill pull --ff-only`, then reload the client. For clients that do not support links, copy the updated complete directory. Follow the client's own documentation for other platforms.
+
+## 4. Installed loading test / 安装自检
+
+In a fresh chat explicitly select the installed skill and ask it to read its installed instructions, report the version and diagnostic marker, and stop without generating images. Expected marker is documented in SKILL.md; do not include it in the test prompt. If reading fails, report the error rather than using GitHub or conversation history as proof of success. Test the standalone skill and minimal plugin separately. ZIP imports do not auto-sync; compatibility is not established until actual loading succeeds.
 
 ## 4. 使用 / 사용
 
